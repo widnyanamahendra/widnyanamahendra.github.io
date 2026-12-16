@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f4">
+  <meta name="description" content="Portofolio web developer — proyek, keahlian, dan informasi kontak.">
+  <title>Widnyana Mahendra — Web Developer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="sidebar"><span></span><span></span></button>
+  <div class="overlay" aria-hidden="true"></div>
+  <aside class="sidebar" id="sidebar" aria-label="Navigasi utama">
+    <p class="brand">Widnyana Mahendra<small>Web Developer</small></p><div class="side-rule"></div>
+    <nav class="nav"><a class="active" href="#home">Beranda</a><a href="#projects">Portofolio</a><a href="#about">Tentang & Skill</a><a href="#contact">Kontak</a></nav>
+    <p class="side-note">Terbuka untuk kesempatan kerja baru.</p>
+  </aside>
+  <main class="main">
+    <section class="hero" id="home">
+      <p class="eyebrow">Halo, saya</p>
+      <h1>Widnyana Mahendra<span>Web Developer</span></h1>
+      <p class="intro">Saya membangun website yang cepat, responsif, dan mudah digunakan. Saya senang mengubah ide menjadi pengalaman web yang rapi dan bermanfaat.</p>
+      <div class="hero-meta"><span>Berbasis di Kota Kamu</span><span>Terbuka untuk peluang kerja</span></div>
+      <div class="actions"><a class="btn primary" href="#projects">Lihat Portofolio <span>↗</span></a><a class="btn dark" href="#about">Tentang Saya</a><a class="btn" href="assets/cv.pdf" target="_blank" rel="noopener">Unduh CV <span>↓</span></a></div>
+      <p class="signature">I Komang Widnyana Mahendra Gunawan</p>
+      <div class="socials"><a href="https://github.com/" aria-label="GitHub">GH</a><a href="https://www.linkedin.com/" aria-label="LinkedIn">in</a><a href="mailto:emailkamu@example.com" aria-label="Email">✉</a></div>
+    </section>
+    <section class="section" id="projects">
+      <div class="section-head"><div><p class="kicker">Karya pilihan</p><h2>Proyek yang saya buat</h2><p class="section-lead">Dua proyek ini menunjukkan cara saya merancang, membangun, dan menyelesaikan masalah lewat web.</p></div></div>
+      <div class="projects">
+        <article class="project reveal"><div class="preview" aria-hidden="true"><div class="browser"><div class="browser-bar"><i></i><i></i><i></i></div><div class="mock-body"><div class="mock-lines"><b></b><b></b><b></b><div class="mock-cta"></div></div><div class="mock-shape"></div></div></div></div><div class="project-info"><div class="project-top"><h3>Tanah Raya Estate</h3><span class="project-link" aria-hidden="true">Buka website ↗</span></div><p>Website Tanah Raya Estate. Klik kartu untuk membuka website proyek ini di tab baru.</p><div class="tags"><span class="tag">Real Estate</span><span class="tag">Website Live</span></div></div><a class="project-hitarea" href="https://tanahrayaestate.com/" target="_blank" rel="noopener noreferrer" aria-label="Buka website Tanah Raya Estate di tab baru"></a></article>
+        <article class="project reveal"><div class="preview" aria-hidden="true"><div class="browser"><div class="browser-bar"><i></i><i></i><i></i></div><div class="mock-body"><div class="mock-lines"><b></b><b></b><b></b><div class="mock-cta"></div></div><div class="mock-shape"></div></div></div></div><div class="project-info"><div class="project-top"><h3>V'Ame Fragrance</h3><span class="project-link" aria-hidden="true">Buka website ↗</span></div><p>Website V'Ame Fragrance. Klik kartu untuk membuka website proyek ini di tab baru.</p><div class="tags"><span class="tag">Fragrance</span><span class="tag">Website Live</span></div></div><a class="project-hitarea" href="https://vamefragrance.dyunprjct.my.id/" target="_blank" rel="noopener noreferrer" aria-label="Buka website V'Ame Fragrance di tab baru"></a></article>
+      </div>
+    </section>
+    <section class="section" id="about"><div class="about-grid"><div><p class="kicker">Sedikit tentang saya</p><h2>Fokus pada web yang berguna dan nyaman dipakai.</h2><div class="about-copy"><p>Saya adalah web developer yang sedang mencari kesempatan untuk berkembang bersama tim produk atau engineering. Saya menikmati proses dari memahami kebutuhan, menyusun antarmuka, sampai membuat fitur bekerja dengan baik.</p><p>Saya terbiasa belajar mandiri, menerima masukan, dan memperhatikan detail seperti tampilan mobile, aksesibilitas, serta kualitas kode. Bagian ini bisa kamu sesuaikan dengan pengalaman dan tujuan kariermu.</p></div></div><div><p class="kicker">Yang saya bawa</p><div class="facts"><div class="fact"><strong>2</strong><span>Proyek portofolio</span></div><div class="fact"><strong>Web</strong><span>Fokus pengembangan</span></div><div class="fact"><strong>Siap</strong><span>Belajar dan berkolaborasi</span></div><div class="fact"><strong>Anda</strong><span>Tambahkan pencapaian</span></div></div><div class="skills"><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">React</span><span class="skill">Git</span><span class="skill">Responsive Design</span></div></div></div></section>
+    <section class="section" id="contact"><div class="contact-box"><div><p class="kicker" style="color:#d2b36f">Mari terhubung</p><h2>Siap ikut membangun sesuatu yang bermanfaat.</h2><p>Saya sedang mencari kesempatan sebagai web developer. Hubungi saya untuk membahas posisi atau kolaborasi.</p></div><a class="btn" href="mailto:emailkamu@example.com">Kirim email <span>↗</span></a></div></section>
+    <footer class="footer"><span>© <span id="year"></span> Widnyana Mahendra</span><span>Dibuat dengan semangat belajar dan secangkir kopi.</span></footer>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>

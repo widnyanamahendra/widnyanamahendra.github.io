@@ -1,0 +1,7 @@
+const toggle=document.querySelector('.menu-toggle'),sidebar=document.querySelector('.sidebar'),overlay=document.querySelector('.overlay');
+    function closeMenu(){sidebar.classList.remove('open');overlay.classList.remove('show');toggle.setAttribute('aria-expanded','false')}
+    toggle.addEventListener('click',()=>{const open=!sidebar.classList.contains('open');sidebar.classList.toggle('open',open);overlay.classList.toggle('show',open);toggle.setAttribute('aria-expanded',String(open))});
+    overlay.addEventListener('click',closeMenu);document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+    document.querySelector('#year').textContent=new Date().getFullYear();
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+    const sections=[...document.querySelectorAll('main section[id]')],links=[...document.querySelectorAll('.nav a')];const navObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting)links.forEach(link=>link.classList.toggle('active',link.hash==='#'+entry.target.id))}),{rootMargin:'-35% 0px -55% 0px'});sections.forEach(section=>navObserver.observe(section));
